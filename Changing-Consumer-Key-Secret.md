@@ -1,4 +1,4 @@
-Third party clients has very limited access to Twitter, they have stricter rate limit, fewer features, and token limit. It's suggested to use your key (or Twitter's official key though it againsts Twitter's ToS).
+Third party clients have very limited access to Twitter with stricter rate limit, fewer features, and token limit. It's recommended to use your own key (or Twitter's official key though it's against Twitter's ToS).
 
 Changing that key is simple, just needs three steps.
 
